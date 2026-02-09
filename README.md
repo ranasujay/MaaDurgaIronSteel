@@ -69,8 +69,8 @@ PORT=5000
 MONGO_URI=mongodb://localhost:27017/maadurga_iron_steel
 JWT_SECRET=your_secret_key_change_in_production
 JWT_EXPIRE=7d
-ADMIN_EMAIL=admin@maadurga.com
-ADMIN_PASSWORD=Admin@123
+ADMIN_EMAIL=*******
+ADMIN_PASSWORD=*******
 ```
 
 4. **Seed database (creates admin user + sample data):**
@@ -106,8 +106,8 @@ Frontend will run on `http://localhost:5173`
 
 ## 🔐 Default Admin Credentials
 
-- **Email:** `admin@maadurga.com`
-- **Password:** `Admin@123`
+- **Email:** `******`
+- **Password:** `******`
 
 ## 📡 API Endpoints
 
